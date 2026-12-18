@@ -111,4 +111,4 @@ Summary: 1 OK, 1 WARN, 0 CRIT
 
 ## 许可证
 
-Proprietary. All rights reserved. See LICENSE.
+可任选 [Apache License 2.0](LICENSE-APACHE) 或 [MIT License](LICENSE-MIT) 使用。

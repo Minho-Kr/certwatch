@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 authors = ["Minho"]
 description = "Never let a TLS certificate expire by surprise: check servers and local cert files, with monitoring exit codes and a status page"
-license = "LicenseRef-Proprietary"
+license = "MIT OR Apache-2.0"
 repository = "https://github.com/Minho-Kr/certwatch"
 publish = false
 
